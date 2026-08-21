@@ -1,0 +1,91 @@
+/* Main Container */
+
+.container-fluid {
+  padding: 30px;
+}
+/* Weather Card */
+
+.weather-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Hourly List */
+
+/* .hourly-list {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 10px;
+}
+
+.hourly-item {
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  min-width: 80px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+} */
+
+/* Highlight Panel */
+
+.highlight-panel {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Week Panel */
+
+.week-panel {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  height: 100%;
+}
+.week-row{
+  cursor:pointer;
+}
+
+.week-row:hover{
+  background:rgba(255,255,255,0.1);
+}
+
+/* Search Bar */
+
+.search-bar input {
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+}
+
+/* Unit Switch */
+
+.unit-switch button {
+  border-radius: 10px;
+  margin-right: 5px;
+}
+
+/* Loading Screen */
+
+.loading-screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+/* Welcome Screen */
+
+.welcome-screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

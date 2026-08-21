@@ -1,0 +1,97 @@
+
+.weather-card{
+  background:#1f2a3a;
+  border-radius:14px;
+  padding:18px;
+  color:#e5ebf2;
+  margin-bottom:20px;
+}
+
+.weather-location{
+  font-size:20px;
+  font-weight:600;
+}
+
+.weather-date{
+  font-size:14px;
+  opacity:0.7;
+}
+
+.rain-box{
+  text-align:right;
+  background:#ffffff20;
+  padding:8px 12px;
+  border-radius:8px;
+}
+
+.rain-box span{
+  font-size:12px;
+  opacity:0.8;
+}
+
+.rain-box h4{
+  margin:0;
+  font-size:18px;
+  font-weight:600;
+}
+
+.temp{
+  font-size:48px;
+  font-weight:700;
+}
+
+.desc{
+  font-size:16px;
+  opacity:0.85;
+}
+
+.weather-icon{
+  width:90px;
+}
+
+.highpanel-card img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 10px;
+}
+.icon {
+  width: 45px;
+  height: 45px;
+  float: left;
+  margin-right: 12px;
+}
+.label {
+  font-size: 14px;
+  color: #9aa6b2;
+  margin: 0;
+}
+.weather-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+@media (max-width: 576px){
+  .weather-header{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .rain-box{
+    align-self:flex-start;
+  }
+}
+
+.weather-main{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+@media (max-width: 576px){
+  .weather-main{
+    flex-direction:column;
+    gap:12px;
+    text-align:center;
+  }
+}

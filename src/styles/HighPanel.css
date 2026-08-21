@@ -1,0 +1,88 @@
+.highpanel{
+  width:100%;
+  margin-top:20px;
+  padding:18px;
+  background:#1f2a3a;
+  border-radius:16px;
+  transition: all 0.3s ease;
+}
+
+.highpanel-header{
+  margin-bottom:16px;
+}
+
+.highpanel-header h3{
+  color:white;
+  font-size:20px;
+  font-weight:600;
+  letter-spacing:0.3px;
+}
+.highpanel-card{
+  background:#ffffff;
+  border-radius:12px;
+  padding:14px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  transition:0.2s;
+}
+
+.highpanel-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 6px 14px rgba(0,0,0,0.15);
+}
+
+.icon{
+  width:28px;
+  height:28px;
+}
+
+.card-info{
+  display:flex;
+  flex-direction:column;
+}
+
+.label{
+  font-size:12px;
+  color:#6b7280;
+}
+
+.value{
+  font-size:18px;
+  font-weight:700;
+  color:#111827;
+}
+
+.toggle-btn{
+  margin-top:16px;
+  width:100%;
+  border:none;
+  background:#2f3d52;
+  color:white;
+  border-radius:10px;
+  padding:10px;
+  cursor:pointer;
+  font-size:14px;
+  transition:0.2s;
+}
+
+.toggle-btn:hover{
+  background:#3a4a63;
+}
+.highpanel-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+
+@media (max-width: 992px){
+  .highpanel-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media (max-width: 576px){
+  .highpanel-grid{
+    grid-template-columns:1fr;
+  }
+}

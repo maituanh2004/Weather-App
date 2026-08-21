@@ -1,0 +1,89 @@
+.weekpanel {
+  width: 100%;
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.weekpanel-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+
+.week-row:last-child {
+  border-bottom: none;
+}
+
+.week-day {
+  font-size: 16px;
+  font-weight: 500;
+  width: 120px;
+  white-space: nowrap;
+}
+
+.week-icon {
+  width: 42px;
+  height: 42px;
+}
+.week-temp {
+  font-size: 18px;
+  font-weight: 600;
+}
+.week-today-btn {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.week-today-btn:hover {
+  background: #ffffff;
+}
+.week-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+@media (max-width: 992px){
+  .week-day{
+    width:100px;
+  }
+}
+
+@media (max-width: 576px){
+  .week-row{
+    flex-wrap:wrap;
+    gap:6px;
+  }
+
+  .week-day{
+    width:100%;
+  }
+
+  .week-icon{
+    order:2;
+  }
+
+  .week-temp{
+    order:3;
+    margin-left:auto;
+  }
+}
+
+@media (min-width: 1200px){
+  .week-row{
+    padding:12px 0;
+  }
+
+  .week-day{
+    width:140px;
+  }
+}

@@ -1,0 +1,21 @@
+// Theme colors
+$app-bg: #0e1624;
+$card-bg: #1f2a3a;
+$text-main: #e5ebf2;
+$text-muted: #9aa3ad;
+
+// Bootstrap override
+$primary: $app-bg;
+$secondary: $card-bg;
+$info: $text-main;
+$danger: $text-muted;
+
+// custom breakpoints
+$grid-breakpoints: (
+  xs: 420px,
+  sm: 600px,
+  md: 780px,
+  lg: 1000px,
+  xl: 1240px,
+  xxl: 1440px
+);
